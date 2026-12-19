@@ -1,0 +1,32 @@
+== variant A (kkqhgy04) iteration 250
+standing  n= 16  tripod=16  head force median=32.1N max=48.5N  slam-marked=14
+partway   n= 16  headstand=14  tripod=2  head force median=25.9N max=56.4N  slam-marked=0
+hold      n= 16  headstand=16  head force median=8.6N max=10.5N  slam-marked=0
+== variant A (kkqhgy04) iteration 500
+standing  n= 16  tripod=16  head force median=20.2N max=44.6N  slam-marked=14
+partway   n= 16  headstand=16  head force median=27.7N max=52.6N  slam-marked=2
+hold      n= 16  fell_backward=1  headstand=15  head force median=9.4N max=17.3N  slam-marked=1
+== variant B (1wy6aqq5) iteration 250
+standing  n= 16  tripod=16  head force median=19.8N max=53.9N  slam-marked=15
+partway   n= 16  headstand=8  tripod=8  head force median=28.7N max=47.9N  slam-marked=3
+hold      n= 16  fell_backward=1  headstand=15  head force median=8.7N max=10.8N  slam-marked=0
+== variant B (1wy6aqq5) iteration 500
+standing  n= 16  tripod=16  head force median=21.3N max=51.2N  slam-marked=12
+partway   n= 16  headstand=14  tripod=2  head force median=27.2N max=71.8N  slam-marked=1
+hold      n= 16  fell_backward=1  headstand=15  head force median=9.1N max=15.0N  slam-marked=0
+== variant C (w1gxsjz1) iteration 250
+standing  n= 16  tripod=16  head force median=30.0N max=69.5N  slam-marked=16
+partway   n= 16  headstand=16  head force median=25.6N max=55.2N  slam-marked=2
+hold      n= 16  headstand=16  head force median=9.2N max=12.5N  slam-marked=0
+== variant C (w1gxsjz1) iteration 500
+standing  n= 16  tripod=16  head force median=31.0N max=52.3N  slam-marked=14
+partway   n= 16  headstand=16  head force median=26.1N max=46.6N  slam-marked=2
+hold      n= 16  headstand=16  head force median=9.8N max=21.6N  slam-marked=1
+== variant D (srr6dlvo) iteration 250
+standing  n= 16  fell_backward=16  head force median=21.3N max=67.8N  slam-marked=14
+partway   n= 16  headstand=14  tripod=2  head force median=28.0N max=55.2N  slam-marked=2
+hold      n= 16  headstand=16  head force median=9.1N max=13.4N  slam-marked=0
+== variant D (srr6dlvo) iteration 500
+standing  n= 16  fell_backward=16  head force median=13.2N max=26.9N  slam-marked=11
+partway   n= 16  headstand=15  tripod=1  head force median=26.0N max=54.2N  slam-marked=1
+hold      n= 16  headstand=16  head force median=8.7N max=18.7N  slam-marked=0
